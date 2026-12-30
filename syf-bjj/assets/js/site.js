@@ -14,7 +14,7 @@
   function track(name, params) { if (typeof window.gtag === "function") window.gtag("event", name, params); }
 
   /* ---------- Menu ---------- */
-  var toggle = $(".nav-toggle"), nav = $("#site-nav"), desktop = window.matchMedia("(min-width: 1120px)");
+  var toggle = $(".nav-toggle"), nav = $("#site-nav"), desktop = window.matchMedia("(min-width: 1200px)");
   function setNav(open) {
     toggle.setAttribute("aria-expanded", String(open));
     $(".label", toggle).textContent = open ? "Close" : "Menu";
@@ -99,9 +99,19 @@
     });
   });
 
-  /* ---------- Past events leave the page by themselves ---------- */
-  $$(".event").forEach(function (e) { if (e.dataset.until < today) e.remove(); });
-  if ($("[data-no-events]")) $("[data-no-events]").hidden = $$(".event").length > 0;
+  /* ---------- Pop-up notice: once per visitor, and again when the academy changes it ---------- */
+  var notice = $("#notice");
+  if (notice && notice.showModal) {
+    var seen = null;
+    try { seen = localStorage.getItem("syf-notice"); } catch (e) { /* storage blocked: show it */ }
+    if (seen !== notice.dataset.key) {
+      notice.showModal();
+      notice.addEventListener("close", function () {
+        try { localStorage.setItem("syf-notice", notice.dataset.key); } catch (e) { /* storage blocked */ }
+      });
+      notice.addEventListener("click", function (e) { if (e.target === notice || e.target.closest("a")) notice.close(); });
+    }
+  }
 
   /* ---------- Home panel and events calendar ---------- */
   var source = $("#calendar-data"), data = source && JSON.parse(source.textContent);

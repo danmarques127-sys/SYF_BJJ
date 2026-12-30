@@ -38,3 +38,11 @@ build/
 .env
 .env.*
 __pycache__/
+
+# Panel: private data, created on the server
+syf-admin.php
+syf-bjj/admin/storage/*
+!syf-bjj/admin/storage/.htaccess
+!syf-bjj/admin/storage/default.json
+syf-bjj/admin/uploads/*
+!syf-bjj/admin/uploads/.htaccess
