@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&amp;family=Manrope:wght@400;600;700&amp;display=swap">
-<link rel="stylesheet" href="../assets/css/site.css?v=1.1.0">
+<link rel="stylesheet" href="../assets/css/site.css?v=1.1.1">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -47,6 +47,6 @@
 <div><h2>Visit</h2><ul><li><a href="https://www.google.com/maps/search/?api=1&amp;query=600+Washington+St%2C+Brighton%2C+MA+02135" target="_blank" rel="noopener">600 Washington St<br>Brighton, MA 02135</a></li><li><a href="tel:+18572518223">(857) 251-8223</a></li><li><a href="mailto:info@syf-bjj.com">info@syf-bjj.com</a></li></ul></div>
 </div><p class="footer-bottom">© 2026 Submit Your Friend Academy. All rights reserved. <a href="../privacy.html">Privacy policy</a></p></div></footer>
 <div class="mobile-cta"><a class="btn btn--line" href="tel:+18572518223"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 4h3l2 5-2.500 1.500a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg> Call</a><a class="btn" href="../contact.html">Free class</a></div>
-<script src="../assets/js/site.js?v=1.1.0" defer></script>
+<script src="../assets/js/site.js?v=1.1.1" defer></script>
 </body>
 </html>

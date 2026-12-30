@@ -8,7 +8,7 @@ After any edit here run:  python3 site-src/syf-bjj/build.py
 # ---------------------------------------------------------------- settings
 BASE = "https://syf-bjj.com/"   # final address, with the last slash
 LIVE = False                    # True only on launch day: removes noindex and turns on the HTTPS redirect
-VERSION = "1.1.0"               # raise it when site.css or site.js changes, so browsers fetch the new file
+VERSION = "1.1.1"               # raise it when site.css or site.js changes, so browsers fetch the new file
 BUILD_DATE = "2026-12-30"
 
 FORMSPREE_ID = None   # CONFIGURE: this client's own form id, e.g. "abcdwxyz". Until then forms open the visitor's email app.

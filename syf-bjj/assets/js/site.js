@@ -73,7 +73,10 @@
       if (d.dataset.day === dayName(today)) d.classList.add("is-today");
     });
     table.insertBefore(tabs, wrap);
-    pick(dayName(today));
+    // Phones open on today, or on the next day that has a class of this program.
+    var names = days.map(function (d) { return d.dataset.day; }), from = names.indexOf(dayName(today));
+    var next = names.slice(from).concat(names).filter(function (n) { return $('[data-day="' + n + '"] [data-groups]', table); })[0];
+    pick(next || dayName(today));
     var filters = $(".filters", table);
     if (!filters) return;
     filters.hidden = false;
