@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Sign in | SYF panel</title><link rel="icon" type="image/png" href="../assets/brand/icon-32.png"><link rel="stylesheet" href="admin.css?v=1"><script>
+addEventListener("beforeunload",function(e){e.stopImmediatePropagation()});
+document.addEventListener("submit",function(e){e.preventDefault();e.stopImmediatePropagation();var f=e.target;
+if(f.dataset.demo){location.href=f.dataset.demo;return}
+var m=document.querySelector(".msg")||document.createElement("p");m.className="msg";m.setAttribute("role","status");m.textContent="This is a demonstration, so nothing was saved. In the real panel, your change would be on the website now.";document.querySelector(".head").after(m);scrollTo(0,0)},true);
+</script></head><body><p style="margin:0;padding:12px 16px;background:#B01C1C;color:#fff;font-weight:600;text-align:center">Demonstration. You can try everything, but nothing is saved.</p><main class="login"><img src="../assets/brand/logo.webp" width="785" height="301" alt="Submit Your Friend Academy">
+<h1>Academy panel</h1><p>Type any user name and password to look around.</p>
+<form data-demo="notices.html"><label>User name<input autocomplete="username" autocapitalize="none" required maxlength="80"></label>
+<label>Password<input type="password" autocomplete="current-password" required maxlength="200"></label>
+<button class="btn">Sign in</button></form></main></body></html>

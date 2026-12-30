@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Blog | SYF panel</title><link rel="icon" type="image/png" href="../assets/brand/icon-32.png"><link rel="stylesheet" href="admin.css?v=1"><script>
+addEventListener("beforeunload",function(e){e.stopImmediatePropagation()});
+document.addEventListener("submit",function(e){e.preventDefault();e.stopImmediatePropagation();var f=e.target;
+if(f.dataset.demo){location.href=f.dataset.demo;return}
+var m=document.querySelector(".msg")||document.createElement("p");m.className="msg";m.setAttribute("role","status");m.textContent="This is a demonstration, so nothing was saved. In the real panel, your change would be on the website now.";document.querySelector(".head").after(m);scrollTo(0,0)},true);
+</script></head><body><p style="margin:0;padding:12px 16px;background:#B01C1C;color:#fff;font-weight:600;text-align:center">Demonstration. You can try everything, but nothing is saved.</p><header class="bar"><a href="../index.html"><img src="../assets/brand/logo.webp" width="785" height="301" alt="SYF Academy, open the website"></a>
+<form data-demo="index.html"><button class="btn btn--ghost">Sign out</button></form></header>
+<nav class="tabs" aria-label="Panel"><a href="notices.html">Notices</a><a href="schedule.html">Schedule</a><a href="events.html">Events</a><a href="prices.html">Prices</a><a href="gallery.html">Gallery</a><a href="blog.html" aria-current="page">Blog</a><a href="coaches.html">Coaches</a><a href="programs.html">Programs</a><a href="questions.html">Questions</a><a href="camp.html">Summer camp</a><a href="password.html">Password</a></nav>
+<main>
+<div class="head"><h1>Blog</h1><a href="../blog/index.html" target="_blank">See it on the website</a></div>
+<p><a href="blog.html">All posts</a></p><form enctype="multipart/form-data" class="card"><input type="hidden" name="whole" value="1"><input type="hidden" name="slug" value="kids-jiu-jitsu-parents-guide"><label class="f f--text">Title<input type="text" name="title" value="Kids Jiu-Jitsu: A Short Guide for Parents" required maxlength="120"></label><label class="f f--date">Date (a future date waits until that day)<input type="date" name="date" value="2026-12-30" required></label><label class="f">Status<select name="status"><option value="published" selected>Published</option><option value="draft">Draft, only you see it</option></select></label><label class="f f--wide">Summary<small>One or two sentences, shown on the card and in Google.</small><textarea name="summary" rows="2">What children learn, how the age groups work at SYF and how to tell after one class whether it is a good fit.</textarea></label><label class="f f--wide">Cover photo (optional)<input type="file" name="image" accept="image/jpeg,image/png,image/webp"></label><label class="f f--wide">Text<small>An empty line starts a paragraph. ## Heading, **bold**, - list item, [link text](https://...)</small><textarea name="body" rows="18">Parents usually ask two things: will my child be safe, and will it help with confidence? Here is what to look for.
+
+## What they learn
+
+Jiu-jitsu has no punches or kicks. Children learn to hold, escape and control a partner, and to stop the moment the other child taps. That last part teaches more about respect than any speech.
+
+They also learn to lose a round and start the next one. It is a small lesson that shows up later in homework and on the playground.
+
+## Age groups at SYF
+
+- **Ages 4 to 6.** 45-minute classes, Monday to Friday.
+- **Ages 6 to 12.** One-hour classes, seven days a week. On some days the group is split by age, on others into boys and girls.
+
+Times are on the [schedule](schedule.html).
+
+## How to judge a first class
+
+1. Does the coach know the children by name?
+2. Do the older kids help the younger ones?
+3. Does your child ask when the next class is?
+
+The third answer matters most. The first class is free, so [book one](contact.html) and watch from the waiting area.</textarea></label><div class="save"><button class="btn">Save</button></div></form><form data-confirm="Delete this post? This cannot be undone."><input type="hidden" name="whole" value="1"><input type="hidden" name="slug" value="kids-jiu-jitsu-parents-guide"><button class="btn btn--ghost" name="action" value="delete">Delete this post</button></form></main><script src="admin.js?v=1"></script></body></html>
